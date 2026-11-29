@@ -1018,5 +1018,17 @@
     "mph": 31.6,
     "bms_c": 250,
     "date": "2026-11-28"
+  },
+  {
+    "cart_name": "Club Car Precedent 72V 100Ah LiFePO4 High-Speed Setup w/ 23\" Tires",
+    "slug": "club-car-precedent-72v-100ah-lifepo4-high-speed-setup-w-23-tires-range-mph-calculator",
+    "title": "Club Car Precedent 72V 100Ah LiFePO4 High-Speed Setup w/ 23\" Tires Range, BMS Amps & MPH Speed Calculator (2026)",
+    "description": "Calculate exact LiFePO4 driving range (60 miles on 7,680 Wh), top speed (33.0 MPH w/ 23\" tires), 250A/690A BMS sizing, and 285-lb weight drop for Club Car Precedent 72V 100Ah LiFePO4 High-Speed Setup w/ 23\" Tires.",
+    "volts": 72,
+    "ah": 100,
+    "miles": 60,
+    "mph": 33.0,
+    "bms_c": 250,
+    "date": "2026-11-29"
   }
 ]
