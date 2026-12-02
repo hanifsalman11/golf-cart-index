@@ -1078,5 +1078,17 @@
     "mph": 20.3,
     "bms_c": 150,
     "date": "2026-12-01"
+  },
+  {
+    "cart_name": "Club Car DS 36V 105Ah LiFePO4 (300A Controller) w/ 23\" Tires",
+    "slug": "club-car-ds-36v-105ah-lifepo4-300a-controller-w-23-tires-range-mph-calculator",
+    "title": "Club Car DS 36V 105Ah LiFePO4 (300A Controller) w/ 23\" Tires Range, BMS Amps & MPH Speed Calculator (2026)",
+    "description": "Calculate exact LiFePO4 driving range (31 miles on 4,032 Wh), top speed (21.2 MPH w/ 23\" tires), 150A/350A BMS sizing, and 245-lb weight drop for Club Car DS 36V 105Ah LiFePO4 (300A Controller) w/ 23\" Tires.",
+    "volts": 36,
+    "ah": 105,
+    "miles": 31,
+    "mph": 21.2,
+    "bms_c": 150,
+    "date": "2026-12-02"
   }
 ]
