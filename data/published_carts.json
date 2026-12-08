@@ -1210,5 +1210,17 @@
     "mph": 25.1,
     "bms_c": 250,
     "date": "2026-12-08"
+  },
+  {
+    "cart_name": "Club Car DS 48V 105Ah LiFePO4 (600A Navitas AC) w/ 20.5\" Tires",
+    "slug": "club-car-ds-48v-105ah-lifepo4-600a-navitas-ac-w-205-tires-range-mph-calculator",
+    "title": "Club Car DS 48V 105Ah LiFePO4 (600A Navitas AC) w/ 20.5\" Tires Range, BMS Amps & MPH Speed Calculator (2026)",
+    "description": "Calculate exact LiFePO4 driving range (49 miles on 5,376 Wh), top speed (27.8 MPH w/ 20.5\" tires), 250A/690A BMS sizing, and 285-lb weight drop for Club Car DS 48V 105Ah LiFePO4 (600A Navitas AC) w/ 20.5\" Tires.",
+    "volts": 48,
+    "ah": 105,
+    "miles": 49,
+    "mph": 27.8,
+    "bms_c": 250,
+    "date": "2026-12-08"
   }
 ]
