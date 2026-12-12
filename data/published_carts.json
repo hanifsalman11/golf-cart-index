@@ -1270,5 +1270,17 @@
     "mph": 29.8,
     "bms_c": 250,
     "date": "2026-12-11"
+  },
+  {
+    "cart_name": "Club Car DS 72V 100Ah LiFePO4 High-Speed Setup w/ 22\" Tires",
+    "slug": "club-car-ds-72v-100ah-lifepo4-high-speed-setup-w-22-tires-range-mph-calculator",
+    "title": "Club Car DS 72V 100Ah LiFePO4 High-Speed Setup w/ 22\" Tires Range, BMS Amps & MPH Speed Calculator (2026)",
+    "description": "Calculate exact LiFePO4 driving range (60 miles on 7,680 Wh), top speed (32.0 MPH w/ 22\" tires), 250A/690A BMS sizing, and 285-lb weight drop for Club Car DS 72V 100Ah LiFePO4 High-Speed Setup w/ 22\" Tires.",
+    "volts": 72,
+    "ah": 100,
+    "miles": 60,
+    "mph": 32.0,
+    "bms_c": 250,
+    "date": "2026-12-12"
   }
 ]
