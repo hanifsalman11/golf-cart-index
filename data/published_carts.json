@@ -1546,5 +1546,29 @@
     "mph": 16.8,
     "bms_c": 150,
     "date": "2026-12-22"
+  },
+  {
+    "cart_name": "What Is A Club Car Precedent",
+    "slug": "what-is-a-club-car-precedent-range-mph-calculator",
+    "title": "What Is A Club Car Precedent Range, BMS Amps & MPH Speed Calculator (2026)",
+    "description": "Calculate exact LiFePO4 driving range (49 miles on 5,376 Wh), top speed (21.6 MPH w/ 20.5\" tires), 200A/460A BMS sizing, and 285-lb weight drop for What Is A Club Car Precedent.",
+    "volts": 48,
+    "ah": 105,
+    "miles": 49,
+    "mph": 21.6,
+    "bms_c": 200,
+    "date": "2026-12-22"
+  },
+  {
+    "cart_name": "EZGO TXT 36V 105Ah LiFePO4 (300A Controller) w/ 20.5\" Tires",
+    "slug": "ezgo-txt-36v-105ah-lifepo4-300a-controller-w-205-tires-range-mph-calculator",
+    "title": "EZGO TXT 36V 105Ah LiFePO4 (300A Controller) w/ 20.5\" Tires Range, BMS Amps & MPH Speed Calculator (2026)",
+    "description": "Calculate exact LiFePO4 driving range (37 miles on 4,032 Wh), top speed (18.6 MPH w/ 20.5\" tires), 150A/350A BMS sizing, and 245-lb weight drop for EZGO TXT 36V 105Ah LiFePO4 (300A Controller) w/ 20.5\" Tires.",
+    "volts": 36,
+    "ah": 105,
+    "miles": 37,
+    "mph": 18.6,
+    "bms_c": 150,
+    "date": "2026-12-22"
   }
 ]
