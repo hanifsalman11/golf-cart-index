@@ -1582,5 +1582,17 @@
     "mph": 20.0,
     "bms_c": 150,
     "date": "2026-12-23"
+  },
+  {
+    "cart_name": "EZGO TXT 36V 105Ah LiFePO4 (300A Controller) w/ 23\" Tires",
+    "slug": "ezgo-txt-36v-105ah-lifepo4-300a-controller-w-23-tires-range-mph-calculator",
+    "title": "EZGO TXT 36V 105Ah LiFePO4 (300A Controller) w/ 23\" Tires Range, BMS Amps & MPH Speed Calculator (2026)",
+    "description": "Calculate exact LiFePO4 driving range (31 miles on 4,032 Wh), top speed (20.9 MPH w/ 23\" tires), 150A/350A BMS sizing, and 245-lb weight drop for EZGO TXT 36V 105Ah LiFePO4 (300A Controller) w/ 23\" Tires.",
+    "volts": 36,
+    "ah": 105,
+    "miles": 31,
+    "mph": 20.9,
+    "bms_c": 150,
+    "date": "2026-12-23"
   }
 ]
