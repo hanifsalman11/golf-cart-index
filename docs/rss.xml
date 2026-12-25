@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/golf-cart-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>EZGO TXT 48V 100Ah LiFePO4 (350A Controller) w/ 23" Tires Range, BMS Amps & MPH Speed Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/golf-cart-index/ezgo-txt-48v-100ah-lifepo4-350a-controller-w-23-tires-range-mph-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/golf-cart-index/ezgo-txt-48v-100ah-lifepo4-350a-controller-w-23-tires-range-mph-calculator.html</guid>
+      <description>Calculate exact LiFePO4 driving range (40 miles on 5,120 Wh), top speed (23.7 MPH w/ 23" tires), 200A/400A BMS sizing, and 285-lb weight drop for EZGO TXT 48V 100Ah LiFePO4 (350A Controller) w/ 23" Tires.</description>
+    </item>
+    <item>
       <title>EZGO TXT 48V 100Ah LiFePO4 (350A Controller) w/ 22" Tires Range, BMS Amps & MPH Speed Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/golf-cart-index/ezgo-txt-48v-100ah-lifepo4-350a-controller-w-22-tires-range-mph-calculator.html</link>
       <guid>https://hanifsalman11.github.io/golf-cart-index/ezgo-txt-48v-100ah-lifepo4-350a-controller-w-22-tires-range-mph-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/golf-cart-index/club-car-ds-72v-100ah-lifepo4-high-speed-setup-w-23-tires-range-mph-calculator.html</link>
       <guid>https://hanifsalman11.github.io/golf-cart-index/club-car-ds-72v-100ah-lifepo4-high-speed-setup-w-23-tires-range-mph-calculator.html</guid>
       <description>Calculate exact LiFePO4 driving range (60 miles on 7,680 Wh), top speed (33.4 MPH w/ 23" tires), 250A/690A BMS sizing, and 285-lb weight drop for Club Car DS 72V 100Ah LiFePO4 High-Speed Setup w/ 23" Tires.</description>
-    </item>
-    <item>
-      <title>Club Car DS 72V 100Ah LiFePO4 High-Speed Setup w/ 22" Tires Range, BMS Amps & MPH Speed Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/golf-cart-index/club-car-ds-72v-100ah-lifepo4-high-speed-setup-w-22-tires-range-mph-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/golf-cart-index/club-car-ds-72v-100ah-lifepo4-high-speed-setup-w-22-tires-range-mph-calculator.html</guid>
-      <description>Calculate exact LiFePO4 driving range (60 miles on 7,680 Wh), top speed (32.0 MPH w/ 22" tires), 250A/690A BMS sizing, and 285-lb weight drop for Club Car DS 72V 100Ah LiFePO4 High-Speed Setup w/ 22" Tires.</description>
     </item>
   </channel>
 </rss>
