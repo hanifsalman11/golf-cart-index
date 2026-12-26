@@ -1654,5 +1654,29 @@
     "mph": 22.1,
     "bms_c": 200,
     "date": "2026-12-25"
+  },
+  {
+    "cart_name": "Golf Cart Lithium Battery Near Me",
+    "slug": "golf-cart-lithium-battery-near-me-range-mph-calculator",
+    "title": "Golf Cart Lithium Battery Near Me Range, BMS Amps & MPH Speed Calculator (2026)",
+    "description": "Calculate exact LiFePO4 driving range (49 miles on 5,376 Wh), top speed (21.6 MPH w/ 20.5\" tires), 200A/460A BMS sizing, and 285-lb weight drop for Golf Cart Lithium Battery Near Me.",
+    "volts": 48,
+    "ah": 105,
+    "miles": 49,
+    "mph": 21.6,
+    "bms_c": 200,
+    "date": "2026-12-26"
+  },
+  {
+    "cart_name": "EZGO TXT 48V 105Ah LiFePO4 (440A AC Controller) w/ 20.5\" Tires",
+    "slug": "ezgo-txt-48v-105ah-lifepo4-440a-ac-controller-w-205-tires-range-mph-calculator",
+    "title": "EZGO TXT 48V 105Ah LiFePO4 (440A AC Controller) w/ 20.5\" Tires Range, BMS Amps & MPH Speed Calculator (2026)",
+    "description": "Calculate exact LiFePO4 driving range (49 miles on 5,376 Wh), top speed (24.5 MPH w/ 20.5\" tires), 200A/510A BMS sizing, and 285-lb weight drop for EZGO TXT 48V 105Ah LiFePO4 (440A AC Controller) w/ 20.5\" Tires.",
+    "volts": 48,
+    "ah": 105,
+    "miles": 49,
+    "mph": 24.5,
+    "bms_c": 200,
+    "date": "2026-12-26"
   }
 ]
