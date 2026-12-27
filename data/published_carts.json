@@ -1714,5 +1714,17 @@
     "mph": 24.8,
     "bms_c": 250,
     "date": "2026-12-27"
+  },
+  {
+    "cart_name": "EZGO TXT 48V 105Ah LiFePO4 (600A Navitas AC) w/ 20.5\" Tires",
+    "slug": "ezgo-txt-48v-105ah-lifepo4-600a-navitas-ac-w-205-tires-range-mph-calculator",
+    "title": "EZGO TXT 48V 105Ah LiFePO4 (600A Navitas AC) w/ 20.5\" Tires Range, BMS Amps & MPH Speed Calculator (2026)",
+    "description": "Calculate exact LiFePO4 driving range (49 miles on 5,376 Wh), top speed (27.5 MPH w/ 20.5\" tires), 250A/690A BMS sizing, and 285-lb weight drop for EZGO TXT 48V 105Ah LiFePO4 (600A Navitas AC) w/ 20.5\" Tires.",
+    "volts": 48,
+    "ah": 105,
+    "miles": 49,
+    "mph": 27.5,
+    "bms_c": 250,
+    "date": "2026-12-27"
   }
 ]
